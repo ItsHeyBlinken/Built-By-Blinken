@@ -1188,3 +1188,102 @@ button:hover::before {
         margin-top: 1.25rem;
     }
 }
+
+/* ===== Contact form ===== */
+.contact-form {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background-color: rgba(31, 41, 55, 0.5);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+.contact-field { margin-bottom: 1.25rem; }
+.contact-field label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+    color: var(--light-color);
+}
+.contact-optional { color: var(--muted-color); font-weight: 400; font-size: 0.875rem; }
+.contact-required { color: var(--highlight-color); }
+.contact-field input,
+.contact-field textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border-radius: var(--border-radius);
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    font: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.contact-field textarea { resize: vertical; min-height: 8rem; }
+.contact-field textarea::placeholder { color: var(--muted-color); opacity: 1; }
+.contact-field input:focus-visible,
+.contact-field textarea:focus-visible,
+.contact-submit:focus-visible {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.45);
+}
+.contact-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+}
+.contact-privacy { margin-top: 1rem; text-align: center; }
+.contact-hp {
+    position: absolute !important;
+    left: -10000px !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+@media (min-width: 640px) {
+    .contact-submit { width: auto; }
+}
+
+/* Four header links fit on a phone without clipping Contact. */
+@media (max-width: 767px) {
+    #navbar {
+        height: auto;
+        padding: 0.5rem 0.75rem 0.4rem;
+    }
+    #navbar .container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.25rem;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    #navbar .container > a {
+        align-self: center;
+    }
+    #navbar ul,
+    #navbar li {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        justify-content: space-between;
+        gap: 0.35rem;
+    }
+    #navbar li a {
+        margin: 0 !important;
+        padding-left: 0;
+        padding-right: 0;
+        font-size: 0.8125rem;
+        white-space: nowrap;
+    }
+    main.container {
+        padding-top: 8.75rem;
+    }
+}
