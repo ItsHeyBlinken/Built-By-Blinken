@@ -10,4 +10,6 @@ Decisions Chris confirmed on Dec 9, 2026:
 
 On phones, the header stacks the logo above the links so Home, Templates, Pricing, and Contact all fit. That rule is in `style.css` under `max-width: 767px`.
 
-Next step is Chris’s: commit, deploy, then run the live checklist in Part D of the plan (real submit, inbox, Reply-To, honeypot).
+Chris confirmed on Dec 9, 2026 that the live form is working and Reply on the notification goes to the visitor.
+
+Next step is Chris’s: commit when ready. The honeypot check in Part D is still optional.
